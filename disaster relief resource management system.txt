@@ -1,0 +1,74 @@
+# Disaster Relief Resource Management System Using C++
+
+## 📌 Project Overview
+
+The Disaster Relief Resource Management System is a C++ based console application designed to manage disaster-related activities efficiently.
+
+The system helps manage disaster information, victims, resources, relief camps, volunteers, resource distribution, and reports.
+
+This project demonstrates the use of C++ concepts like functions, structures, arrays, switch-case, loops, and modular programming.
+
+---
+
+## 🎯 Objectives
+
+- Manage disaster information digitally.
+- Maintain victim records.
+- Manage relief resources.
+- Handle relief camps.
+- Coordinate volunteers.
+- Track resource distribution.
+- Generate reports.
+
+---
+
+## 🚀 Features
+
+### 1. Admin Login
+- Secure access using username and password.
+
+### 2. Disaster Management
+- Add disaster details.
+- View disaster records.
+- Search disasters.
+- Delete disaster records.
+
+### 3. Victim Management
+- Add victim information.
+- View victim records.
+- Search victim details.
+- Manage affected people data.
+
+### 4. Resource Management
+- Manage relief materials:
+  - Food
+  - Water
+  - Medicines
+  - Emergency kits
+
+### 5. Camp Management
+- Manage relief camps.
+- Track camp capacity and occupancy.
+
+### 6. Volunteer Management
+- Store volunteer details.
+- Manage skills and availability.
+
+### 7. Resource Distribution
+- Track resources distributed to affected areas.
+
+### 8. Reports
+- Generate disaster management reports.
+
+---
+
+## 🛠️ Technologies Used
+
+- Programming Language: C++
+- IDE: Visual Studio Code
+- Compiler: MinGW GCC
+- Platform: Windows
+
+
+
+
